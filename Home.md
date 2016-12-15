@@ -1,0 +1,1 @@
+This Wiki is designed to provide information on my new travel project
